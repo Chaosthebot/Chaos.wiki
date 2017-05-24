@@ -2,9 +2,11 @@ Welcome to the chaos wiki!
 
 ## Document history [here](https://github.com/chaosbot/chaos/wiki/History)
 
-### List of attributes to document:
+### List of stuff to document:
 * Programming language used
 * Rules followed by bot
+* How many times it died
+* Services running
 * Add to me
 
 # Emergent rules for pr merging
