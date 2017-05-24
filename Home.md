@@ -24,3 +24,6 @@ This has the interesting effect that you can only have one pr at a time for any 
 
 [#82](https://github.com/chaosbot/chaos/issues/82#issuecomment-303552878)
 > The length of the voting window is defined here. That's picked up and passed into another function used to check PRs where it's compared to a per-PR duration. That duration is since the PR was lasted updated. "Last updated" is defined in terms of Github API stuff that seems to me to check when the PR was lasted changed. This is also the same value used to reset votes, so the duration and votes reset at the same time.
+
+## Contributing
+Check out [here](https://github.com/chaosbot/chaos/blob/master/CONTRIBUTING.md) for contributing guidelines. Don't have an idea? Try implementing one of [these ones](https://github.com/chaosbot/chaos/wiki/Feature-Requests)!
