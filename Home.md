@@ -34,4 +34,4 @@ Check out [here](https://github.com/chaosbot/chaos/blob/master/CONTRIBUTING.md) 
 |--------------------------------------|--------------------------------------|----------------------------------------
 | [80](http://chaosthebot.com:80/)     | `server/server.py`                   | static site `server/index.html`
 | [8080](http://chaosthebot.com:8080/) | `chaos.py::HTTPServerRequestHandler` | have a cookie from `data/fortunes.txt`
-| [8081](http://chaosthebot.com:8081/) | ?                                    | logs from `/var/log/supervisor/`
+| [8081](http://chaosthebot.com:8081/) | nginx static directory server        | logs from `/var/log/supervisor/`
