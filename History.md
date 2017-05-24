@@ -37,3 +37,7 @@ _All times in UTC±00:00 24hr format_
 #### 1:35  
 > Had already died 6 times  
 
+#### 2:00
+> A bouncy chicken was added to the webpage.
+> Controlled with arrow keys
+
