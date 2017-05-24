@@ -1,10 +1,38 @@
-This Bot started on sometime during May 23rd (update me)
+# History of chaos  
+This page should log changes to the program and its functionality.
+## Format:
+```
+## Year 
 
-It was using Python at the beginning.
+### Month Day  
+#### Time UTC±00:00 24hr (If known) 
+> Description Of Change  
 
-Running a python server on port 8080 (another broken on port 80?)
-Displaying fortunes
+> Description Of Change  
 
-Had died about 5 times at the end
+### Month Day
+#### Time UTC±00:00 24hr (If known) 
+> Description Of Change  
 
-TODO: format me
+> Description Of Change  
+```
+___
+## 2017  
+
+### May 24th  
+
+#### 00:00
+> Fill Me In
+
+### May 23rd
+> This Bot started on sometime during May 23rd (update me)
+
+> Written in Python 
+
+> Running a python server on port 8080 (another broken on port 80?)  
+
+> Displaying fortunes  
+
+#### 1:35  
+> Had already died 6 times  
+
