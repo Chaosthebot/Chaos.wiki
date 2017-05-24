@@ -10,3 +10,4 @@
 ## Misc
 
 * Edit repo description from PR [#171](https://github.com/chaosbot/chaos/issues/171)
+* Update utils/utils.py::callOnce so it doesn't squash the data file each time a pull is done
