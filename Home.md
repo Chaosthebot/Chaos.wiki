@@ -27,3 +27,11 @@ This has the interesting effect that you can only have one pr at a time for any 
 
 ## Contributing
 Check out [here](https://github.com/chaosbot/chaos/blob/master/CONTRIBUTING.md) for contributing guidelines. Don't have an idea? Try implementing one of [these ones](https://github.com/chaosbot/chaos/wiki/Feature-Requests)!
+
+# Services running
+
+| Port                                 | Where                                | What 
+|--------------------------------------|--------------------------------------|----------------------------------------
+| [80](http://chaosthebot.com:80/)     | `server/server.py`                   | static site `server/index.html`
+| [8080](http://chaosthebot.com:8080/) | `chaos.py::HTTPServerRequestHandler` | have a cookie from `data/fortunes.txt`
+| [8081](http://chaosthebot.com:8081/) | ?                                    | logs from `/var/log/supervisor/`
