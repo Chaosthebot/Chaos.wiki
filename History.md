@@ -41,4 +41,5 @@ _All times in UTC±00:00 24hr format_
 > A bouncy chicken was added to the webpage.
 > Controlled with arrow keys  
 
+#### By End Of Day
 > Final commit count: 66
