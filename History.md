@@ -17,6 +17,7 @@ This page should log changes to the program and its functionality.
 > Description Of Change  
 ```
 ___
+_All times in UTC±00:00 24hr format_
 ## 2017  
 
 ### May 24th  
