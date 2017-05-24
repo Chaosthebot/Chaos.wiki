@@ -22,8 +22,8 @@ _All times in UTC±00:00 24hr format_
 
 ### May 24th  
 
-#### 00:00
-> Fill Me In
+#### 9:12
+> Entire index.html reverted to original look (intentional?)  
 
 ### May 23rd
 > This Bot started on sometime during May 23rd (update me)
