@@ -1,6 +1,4 @@
 ## Voting
-
-* Maybe we can add some additional commands to chaosbot, where a command like i.e. `/vote close` on an issue comment will trigger chaosbot to close an issue after a voting _window_ (not really a right term for this? period would be better? voting period? hmm..) has passed when reactions on that comment are positive considering the default threshold.
 * ADD CHAOS - randomly (and secretly?) choose a voter (per PR) and let their vote have a larger influence (2x, 5x, etc)
 * Let chaosBot comment with a timer on old PRs indicating how long until they are deleted
 
