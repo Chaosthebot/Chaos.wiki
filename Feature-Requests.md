@@ -13,3 +13,4 @@
     * Tag them in comments in their future PR's to double check their syntax/errors
 * Update utils/utils.py::callOnce so it doesn't squash the data file each time a pull is done
 * Mine dogecoin, but make the wallet inaccessible for anyone but the bot itself.
+* Add log errors to main chaosbot page
