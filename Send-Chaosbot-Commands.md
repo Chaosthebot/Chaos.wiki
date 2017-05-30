@@ -9,9 +9,6 @@ Simply use one of these commands as a comment in an issue. If the command receiv
 - [ ] `/vote assign=<USER>` assigns to user when ^^^
 - [ ] `/vote unassign=<USER>` unassigns from user when ^^^
 
-# **Version Control**
-- [ ] `/git revert <commit>` - manually force a revert if something goes bad or we just don't like it
-
 # **Possible Ideas**
 - revert bad code
 - toggle stuff?
