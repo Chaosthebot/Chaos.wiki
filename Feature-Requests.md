@@ -5,6 +5,7 @@
 
 ## Issue Commands
 * Handle command comment is deleted
+* better exception handling
 * convert to using db
 
 ## Services
