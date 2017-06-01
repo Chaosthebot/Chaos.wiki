@@ -3,6 +3,10 @@
 * Let chaosBot comment with a timer on old PRs indicating how long until they are deleted
 * Add a status message (similar to PRs) when voting for an issue command to run. Status says how long until the voting window ends.
 
+## Issue Commands
+* Handle command comment is deleted
+* convert to using db
+
 ## Services
 * Support HTTPS using [certbot](https://certbot.eff.org/all-instructions/#ubuntu-14-04-trusty-none-of-the-above)
 
