@@ -12,6 +12,7 @@ Public key is available here: http://chaosthebot.com/pubkey.txt
 ## Example
 
 ```python
+from encryption import decrypt
 from cryptography.hazmat.backends import default_backend
 from cryptography.hazmat.primitives import hashes
 from cryptography.hazmat.primitives.asymmetric import padding
