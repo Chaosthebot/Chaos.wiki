@@ -24,5 +24,5 @@ encrypted = pkey.encrypt(message, padding.OAEP(
    hashes.SHA1(),
    None
 ))
-print(decrypt(encrypted))  # 'Hello, world!'
+print(decrypt(encrypted))  # b'Hello, world!'
 ```
