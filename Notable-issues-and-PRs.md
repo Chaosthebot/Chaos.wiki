@@ -1,0 +1,1 @@
+- [Have you heard...?](https://github.com/chaosbot/Chaos/issues/162) @ [rudehn](https://github.com/rudehn)
