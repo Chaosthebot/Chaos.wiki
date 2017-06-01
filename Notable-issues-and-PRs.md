@@ -1,1 +1,2 @@
 - [Have you heard...?](https://github.com/chaosbot/Chaos/issues/162) @ [rudehn](https://github.com/rudehn)
+- [But what does it do?](https://github.com/chaosbot/Chaos/issues/238) @ [anythingbot](https://github.com/anythingbot)
