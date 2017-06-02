@@ -18,7 +18,9 @@ Others, we can change almost freely
 >  last modified date is impossible even for the api, i've found. you only get access to the "pushed_at" field of the pr's repo
 which is really bad because the pr's repo's "pushed_at" field gets updated when commits are pushed to it on any branch
 
-This has the interesting effect that you can only have one pr at a time for any user. And there are a few other things that limit the rate at which prs are merged
+This has the interesting effect that you can only have one pr at a time for any user. And there are a few other things that limit the rate at which prs are merged...
+
+EDIT (@mark-i-m): This was fixed by PR [#420](https://github.com/chaosbot/Chaos/pull/420).
 
 ## Current set of rules
 
