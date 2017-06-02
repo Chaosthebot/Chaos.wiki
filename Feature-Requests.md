@@ -10,9 +10,9 @@
 
 ## Services
 * Support HTTPS using [certbot](https://certbot.eff.org/all-instructions/#ubuntu-14-04-trusty-none-of-the-above)
+* Use Flask to serve webpages (discussed a bit in Gitter)
 
 ## Misc
-
 * Auto revet to last known good state if crashed. [#112](https://github.com/chaosbot/chaos/issues/112)
     * Make chaosbot post a slap on the wrist of the owner's PR
     * Tag them in comments in their future PR's to double check their syntax/errors
