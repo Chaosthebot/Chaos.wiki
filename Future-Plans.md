@@ -1,1 +1,1 @@
-#As V2 of the experiment kicks off, we should organize our thoughts, hopes, and plans.
+As V2 of the experiment kicks off, we should organize our thoughts, hopes, and plans.
