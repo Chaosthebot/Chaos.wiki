@@ -1,0 +1,1 @@
+Nobody wants something to be implemented in the bot's code. Or perhaps one could implement a change to the README, showing that discussion of new features is not in the wiki, but in the issues? Nevermind.
